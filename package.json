@@ -1,0 +1,33 @@
+{
+    "name": "galaxyz-synthwave",
+    "displayName": "Galaxyz Synthwave",
+    "description": "Un tema para Visual Studio Code inspirado en las luces de neón, el retro-futurismo y la estética synthwave. Colores vibrantes, contraste fuerte y una atmósfera espacial para que programar se sienta como hackear en los 80’s",
+    "version": "0.0.3",
+    "engines": {
+        "vscode": "^1.68.0"
+    },
+    "categories": [
+        "Themes"
+    ],
+    "contributes": {
+        "themes": [
+            {
+                "label": "Galaxyz Synthwave",
+                "uiTheme": "vs-dark",
+                "path": "./themes/Galaxyz Synthwave-color-theme.json"
+            }
+        ]
+    },
+    
+    "icon": "icons/galaxyz-icon.png",
+    "author":{
+        "name": "Roberto Daniel García Cedeño",
+        "email":"rdgc18@gmail.com",
+        "url":"https://www.linkedin.com/in/robertodanielg"
+    },
+    "repository": {
+        "url": "https://github.com/RobertoGarc/galaxyz-synthwave-ext.git",
+        "type": "git" 
+    },
+    "publisher":"Galaxyz Solutions"
+}
